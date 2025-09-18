@@ -1,0 +1,23 @@
+.container {
+  display: flex;
+  justify-content: center;
+}
+h1 {
+  text-align: center;
+  background-color: yellow;
+}
+.content {
+  border-left: 2px solid greenyellow;
+  padding-left: 10px;
+}
+.menu {
+  padding-right: 30px;
+}
+.post {
+  border: 2px dotted greenyellow;
+  padding: 10px;
+  text-align: right;
+}
+.contact {
+  text-align: center;
+}
